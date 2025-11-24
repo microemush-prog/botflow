@@ -1,0 +1,5 @@
+{
+  "name": "BotFlow Designer",
+  "description": "A visual workflow designer and preview tool for Telegram bot multi-agent systems, powered by Gemini.",
+  "requestFramePermissions": []
+}
